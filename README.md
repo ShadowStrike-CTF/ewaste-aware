@@ -50,8 +50,6 @@ MIT — free to use, modify, and distribute.
 
 Built by **ShadowStrike** for the DEV Community Weekend Challenge: Earth Day Edition 2026.
 
-Built by ShadowStrike — where we build actual tools instead of theatre.
-
 ---
 
 **Recycling program data is Australia-specific and current as of April 2026.**
