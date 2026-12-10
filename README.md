@@ -2,7 +2,7 @@
 
 A Flask web app that guides you through responsible disposal of old tech — sanitise first, then recycle.
 
-Built for the DEV Community Weekend Challenge: Earth Day Edition 2026 by ShadowStrike (Strategos).
+Built for the DEV Community Weekend Challenge: Earth Day Edition 2026 by ShadowStrike.
 
 ## What This Does
 
@@ -50,7 +50,7 @@ MIT — free to use, modify, and distribute.
 
 Built by **ShadowStrike** for the DEV Community Weekend Challenge: Earth Day Edition 2026.
 
-Part of the Strategos project — where we build actual tools instead of theatre. 🎃
+Built by ShadowStrike — where we build actual tools instead of theatre.
 
 ---
 
